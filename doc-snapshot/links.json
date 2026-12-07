@@ -1,0 +1,302 @@
+{
+ "root": "ms-agent-python",
+ "savedAt": "2026-12-07",
+ "pages": {
+  "/ms-agent-python/telemetry": [],
+  "/ms-agent-python/frontend-tools": [
+   "/ms-agent-python/generative-ui",
+   "/ms-agent-python/human-in-the-loop",
+   "/ms-agent-python/inspector"
+  ],
+  "/ms-agent-python/quickstart": [
+   "/ms-agent-python/frontend-tools",
+   "/ms-agent-python/generative-ui/tool-rendering",
+   "/ms-agent-python/human-in-the-loop",
+   "/ms-agent-python/inspector",
+   "/ms-agent-python/intelligence/quickstart",
+   "/ms-agent-python/react-spa",
+   "/ms-agent-python/shared-state"
+  ],
+  "/ms-agent-python/multi-agent/subagents": [
+   "/ms-agent-python/shared-state",
+   "/ms-agent-python/shared-state/streaming"
+  ],
+  "/ms-agent-python/build-with-agents": [],
+  "/ms-agent-python/webmcp": [
+   "/ms-agent-python/frontend-tools"
+  ],
+  "/ms-agent-python/prebuilt-components/popup": [
+   "/ms-agent-python/custom-look-and-feel/slots",
+   "/ms-agent-python/migrate/v2",
+   "/ms-agent-python/prebuilt-components/chat",
+   "/ms-agent-python/prebuilt-components/chat-controls",
+   "/ms-agent-python/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-python/prebuilt-components/sidebar": [
+   "/ms-agent-python/custom-look-and-feel/slots",
+   "/ms-agent-python/migrate/v2",
+   "/ms-agent-python/prebuilt-components/chat",
+   "/ms-agent-python/prebuilt-components/chat-controls",
+   "/ms-agent-python/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-python/prebuilt-components/popup"
+  ],
+  "/ms-agent-python/prebuilt-components/chat-controls": [
+   "/ms-agent-python/intelligence/capture-interactions"
+  ],
+  "/ms-agent-python/voice": [
+   "/ms-agent-python/multimodal-attachments"
+  ],
+  "/ms-agent-python/generative-ui/reasoning": [
+   "/ms-agent-python/custom-look-and-feel/reasoning-messages"
+  ],
+  "/ms-agent-python/community-frameworks": [],
+  "/ms-agent-python/multimodal-attachments": [],
+  "/ms-agent-python/prebuilt-components/chat": [
+   "/ms-agent-python/custom-look-and-feel/css",
+   "/ms-agent-python/custom-look-and-feel/headless-ui",
+   "/ms-agent-python/custom-look-and-feel/slots",
+   "/ms-agent-python/headless-threads",
+   "/ms-agent-python/migrate/v2",
+   "/ms-agent-python/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-python/prebuilt-components/popup",
+   "/ms-agent-python/prebuilt-components/sidebar"
+  ],
+  "/ms-agent-python/prebuilt-components/copilot-threads-drawer": [
+   "/ms-agent-python/AG-UI-Streams",
+   "/ms-agent-python/headless-threads",
+   "/ms-agent-python/prebuilt-components/chat",
+   "/ms-agent-python/threads-lifecycle"
+  ],
+  "/ms-agent-python/headless-threads": [
+   "/ms-agent-python/intelligence/quickstart",
+   "/ms-agent-python/intelligence/self-hosting",
+   "/ms-agent-python/intelligence/threads-explained",
+   "/ms-agent-python/prebuilt-components/copilot-threads-drawer",
+   "/ms-agent-python/threads-import",
+   "/ms-agent-python/threads-lifecycle"
+  ],
+  "/ms-agent-python/custom-look-and-feel/reasoning-messages": [],
+  "/ms-agent-python/custom-look-and-feel/slots": [
+   "/ms-agent-python/custom-look-and-feel/markdown",
+   "/ms-agent-python/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-python/custom-look-and-feel/markdown": [
+   "/ms-agent-python/custom-look-and-feel/slots",
+   "/ms-agent-python/generative-ui/tool-rendering"
+  ],
+  "/ms-agent-python/custom-look-and-feel/headless-ui": [
+   "/ms-agent-python/custom-look-and-feel/slots",
+   "/ms-agent-python/programmatic-control"
+  ],
+  "/ms-agent-python/generative-ui/tool-rendering": [],
+  "/ms-agent-python/custom-look-and-feel/css": [
+   "/ms-agent-python/custom-look-and-feel/headless-ui",
+   "/ms-agent-python/custom-look-and-feel/slots"
+  ],
+  "/ms-agent-python/generative-ui/tool-based": [
+   "/ms-agent-python/custom-look-and-feel/headless-ui",
+   "/ms-agent-python/generative-ui/tool-rendering",
+   "/ms-agent-python/human-in-the-loop"
+  ],
+  "/ms-agent-python/generative-ui/components/surfaces": [
+   "/ms-agent-python/generative-ui/components",
+   "/ms-agent-python/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-python/generative-ui/state-rendering": [
+   "/ms-agent-python/shared-state",
+   "/ms-agent-python/shared-state/streaming"
+  ],
+  "/ms-agent-python/generative-ui/components": [
+   "/ms-agent-python/generative-ui/components/catalogs",
+   "/ms-agent-python/generative-ui/components/from-a2ui",
+   "/ms-agent-python/generative-ui/components/markdown-mode",
+   "/ms-agent-python/generative-ui/components/standard-catalog",
+   "/ms-agent-python/generative-ui/components/state-and-actions",
+   "/ms-agent-python/generative-ui/components/surfaces",
+   "/ms-agent-python/generative-ui/components/theming",
+   "/ms-agent-python/generative-ui/components/transports",
+   "/ms-agent-python/inspector"
+  ],
+  "/ms-agent-python/generative-ui/components/state-and-actions": [
+   "/ms-agent-python/generative-ui/components/catalogs"
+  ],
+  "/ms-agent-python/generative-ui/components/standard-catalog": [
+   "/ms-agent-python/generative-ui/components/catalogs",
+   "/ms-agent-python/generative-ui/components/standard-catalog/audio-player",
+   "/ms-agent-python/generative-ui/components/standard-catalog/badge",
+   "/ms-agent-python/generative-ui/components/standard-catalog/blockquote",
+   "/ms-agent-python/generative-ui/components/standard-catalog/bold",
+   "/ms-agent-python/generative-ui/components/standard-catalog/box",
+   "/ms-agent-python/generative-ui/components/standard-catalog/button",
+   "/ms-agent-python/generative-ui/components/standard-catalog/caption",
+   "/ms-agent-python/generative-ui/components/standard-catalog/card",
+   "/ms-agent-python/generative-ui/components/standard-catalog/carousel",
+   "/ms-agent-python/generative-ui/components/standard-catalog/chart",
+   "/ms-agent-python/generative-ui/components/standard-catalog/check-box",
+   "/ms-agent-python/generative-ui/components/standard-catalog/choice-picker",
+   "/ms-agent-python/generative-ui/components/standard-catalog/citation",
+   "/ms-agent-python/generative-ui/components/standard-catalog/code",
+   "/ms-agent-python/generative-ui/components/standard-catalog/column",
+   "/ms-agent-python/generative-ui/components/standard-catalog/date-time-input",
+   "/ms-agent-python/generative-ui/components/standard-catalog/divider",
+   "/ms-agent-python/generative-ui/components/standard-catalog/entity-card",
+   "/ms-agent-python/generative-ui/components/standard-catalog/favicon",
+   "/ms-agent-python/generative-ui/components/standard-catalog/flashcard-flip",
+   "/ms-agent-python/generative-ui/components/standard-catalog/flow",
+   "/ms-agent-python/generative-ui/components/standard-catalog/follow-up",
+   "/ms-agent-python/generative-ui/components/standard-catalog/form",
+   "/ms-agent-python/generative-ui/components/standard-catalog/grid",
+   "/ms-agent-python/generative-ui/components/standard-catalog/html-view",
+   "/ms-agent-python/generative-ui/components/standard-catalog/icon",
+   "/ms-agent-python/generative-ui/components/standard-catalog/image",
+   "/ms-agent-python/generative-ui/components/standard-catalog/image-grid",
+   "/ms-agent-python/generative-ui/components/standard-catalog/italic",
+   "/ms-agent-python/generative-ui/components/standard-catalog/label",
+   "/ms-agent-python/generative-ui/components/standard-catalog/link",
+   "/ms-agent-python/generative-ui/components/standard-catalog/link-card",
+   "/ms-agent-python/generative-ui/components/standard-catalog/list",
+   "/ms-agent-python/generative-ui/components/standard-catalog/map",
+   "/ms-agent-python/generative-ui/components/standard-catalog/markdown",
+   "/ms-agent-python/generative-ui/components/standard-catalog/math",
+   "/ms-agent-python/generative-ui/components/standard-catalog/modal",
+   "/ms-agent-python/generative-ui/components/standard-catalog/popover",
+   "/ms-agent-python/generative-ui/components/standard-catalog/pressable",
+   "/ms-agent-python/generative-ui/components/standard-catalog/pulse-indicator",
+   "/ms-agent-python/generative-ui/components/standard-catalog/radio",
+   "/ms-agent-python/generative-ui/components/standard-catalog/radio-group",
+   "/ms-agent-python/generative-ui/components/standard-catalog/row",
+   "/ms-agent-python/generative-ui/components/standard-catalog/segmented-control",
+   "/ms-agent-python/generative-ui/components/standard-catalog/select",
+   "/ms-agent-python/generative-ui/components/standard-catalog/shimmer-text",
+   "/ms-agent-python/generative-ui/components/standard-catalog/slider",
+   "/ms-agent-python/generative-ui/components/standard-catalog/spacer",
+   "/ms-agent-python/generative-ui/components/standard-catalog/strikethrough",
+   "/ms-agent-python/generative-ui/components/standard-catalog/svg",
+   "/ms-agent-python/generative-ui/components/standard-catalog/table",
+   "/ms-agent-python/generative-ui/components/standard-catalog/tabs",
+   "/ms-agent-python/generative-ui/components/standard-catalog/text",
+   "/ms-agent-python/generative-ui/components/standard-catalog/text-area",
+   "/ms-agent-python/generative-ui/components/standard-catalog/text-field",
+   "/ms-agent-python/generative-ui/components/standard-catalog/title",
+   "/ms-agent-python/generative-ui/components/standard-catalog/tooltip",
+   "/ms-agent-python/generative-ui/components/standard-catalog/underline",
+   "/ms-agent-python/generative-ui/components/standard-catalog/video",
+   "/ms-agent-python/generative-ui/components/theming"
+  ],
+  "/ms-agent-python/generative-ui/components/markdown-mode": [
+   "/ms-agent-python/generative-ui/components/state-and-actions",
+   "/ms-agent-python/generative-ui/components/surfaces",
+   "/ms-agent-python/generative-ui/components/transports"
+  ],
+  "/ms-agent-python/generative-ui/components/catalogs": [
+   "/ms-agent-python/generative-ui/components",
+   "/ms-agent-python/generative-ui/components/standard-catalog",
+   "/ms-agent-python/generative-ui/components/state-and-actions"
+  ],
+  "/ms-agent-python/generative-ui/components/transports": [
+   "/ms-agent-python/generative-ui/components/markdown-mode",
+   "/ms-agent-python/generative-ui/components/standard-catalog"
+  ],
+  "/ms-agent-python/generative-ui/components/theming": [],
+  "/ms-agent-python/generative-ui/a2ui/fixed-schema": [
+   "/ms-agent-python/generative-ui/a2ui/advanced",
+   "/ms-agent-python/generative-ui/a2ui/dynamic-schema"
+  ],
+  "/ms-agent-python/generative-ui/a2ui/dynamic-schema": [
+   "/ms-agent-python/generative-ui/a2ui/fixed-schema"
+  ],
+  "/ms-agent-python/generative-ui/json-render": [
+   "/ms-agent-python/generative-ui/hashbrown"
+  ],
+  "/ms-agent-python/generative-ui/a2ui": [
+   "/ms-agent-python/generative-ui/a2ui/dynamic-schema",
+   "/ms-agent-python/generative-ui/a2ui/fixed-schema",
+   "/ms-agent-python/generative-ui/a2ui/styling",
+   "/ms-agent-python/generative-ui/components"
+  ],
+  "/ms-agent-python/generative-ui/hashbrown": [
+   "/ms-agent-python/generative-ui/json-render"
+  ],
+  "/ms-agent-python/generative-ui/components/from-a2ui": [
+   "/ms-agent-python/generative-ui/components/catalogs",
+   "/ms-agent-python/generative-ui/components/markdown-mode",
+   "/ms-agent-python/generative-ui/components/standard-catalog",
+   "/ms-agent-python/generative-ui/components/state-and-actions",
+   "/ms-agent-python/generative-ui/components/surfaces"
+  ],
+  "/ms-agent-python/shared-state": [
+   "/ms-agent-python/inspector",
+   "/ms-agent-python/programmatic-control",
+   "/ms-agent-python/shared-state/agent-readonly",
+   "/ms-agent-python/shared-state/rendering-in-app",
+   "/ms-agent-python/shared-state/streaming"
+  ],
+  "/ms-agent-python/shared-state/agent-readonly": [
+   "/ms-agent-python/inspector",
+   "/ms-agent-python/shared-state",
+   "/ms-agent-python/shared-state/streaming"
+  ],
+  "/ms-agent-python/shared-state/streaming": [
+   "/ms-agent-python/shared-state"
+  ],
+  "/ms-agent-python/generative-ui/open-generative-ui": [
+   "/ms-agent-python/frontend-tools"
+  ],
+  "/ms-agent-python/shared-state/rendering-in-app": [
+   "/ms-agent-python/shared-state",
+   "/ms-agent-python/shared-state/agent-readonly",
+   "/ms-agent-python/shared-state/streaming"
+  ],
+  "/ms-agent-python/generative-ui/mcp-apps": [
+   "/ms-agent-python/intelligence/quickstart"
+  ],
+  "/ms-agent-python/human-in-the-loop/useInterrupt": [
+   "/ms-agent-python/human-in-the-loop"
+  ],
+  "/ms-agent-python/human-in-the-loop/governed-actions": [
+   "/ms-agent-python/frontend-tools",
+   "/ms-agent-python/human-in-the-loop",
+   "/ms-agent-python/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-python/vs-code-extension": [
+   "/ms-agent-python/troubleshooting/event-inspector",
+   "/ms-agent-python/troubleshooting/hook-explorer"
+  ],
+  "/ms-agent-python/inspector": [
+   "/ms-agent-python/AG-UI-Streams",
+   "/ms-agent-python/agent-config",
+   "/ms-agent-python/agentic-protocols/ag-ui",
+   "/ms-agent-python/backend/copilot-runtime",
+   "/ms-agent-python/backend/runtime-endpoints",
+   "/ms-agent-python/frontend-tools",
+   "/ms-agent-python/generative-ui/components",
+   "/ms-agent-python/headless-threads",
+   "/ms-agent-python/intelligence/overview",
+   "/ms-agent-python/intelligence/quickstart",
+   "/ms-agent-python/learning",
+   "/ms-agent-python/quickstart",
+   "/ms-agent-python/shared-state",
+   "/ms-agent-python/shared-state/agent-readonly",
+   "/ms-agent-python/troubleshooting/debug-mode",
+   "/ms-agent-python/troubleshooting/error-debugging",
+   "/ms-agent-python/vs-code-extension"
+  ],
+  "/ms-agent-python/human-in-the-loop": [
+   "/ms-agent-python/human-in-the-loop/headless",
+   "/ms-agent-python/human-in-the-loop/useInterrupt",
+   "/ms-agent-python/inspector"
+  ],
+  "/ms-agent-python/human-in-the-loop/headless": [
+   "/ms-agent-python/human-in-the-loop",
+   "/ms-agent-python/human-in-the-loop/useInterrupt"
+  ],
+  "/ms-agent-python/agent-app-context": [
+   "/ms-agent-python/auth",
+   "/ms-agent-python/quickstart"
+  ],
+  "/ms-agent-python/programmatic-control": [
+   "/ms-agent-python/headless",
+   "/ms-agent-python/human-in-the-loop"
+  ]
+ }
+}
