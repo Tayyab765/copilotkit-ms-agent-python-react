@@ -9,7 +9,7 @@ const errs = [];
 page.on('pageerror', e => errs.push('pageerror: ' + e.message.slice(0, 300)));
 page.on('console', m => { if (m.type() === 'error') errs.push('console: ' + m.text().slice(0, 300)); });
 page.on('response', r => { if (r.status() >= 400) errs.push(`http ${r.status()} ${r.url()}`); });
-await page.goto('http://localhost:3080' + route, { waitUntil: 'load', timeout: 180000 });
+await page.goto('http://localhost:3260' + route, { waitUntil: 'load', timeout: 180000 });
 const input = page.locator('textarea').first();
 if (prompt !== '-') {
   await input.waitFor({ timeout: 60000 });

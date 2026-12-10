@@ -4,7 +4,7 @@ const require = createRequire(new URL('../autorecorder/package.json', import.met
 const { chromium } = require('playwright');
 const [route, shot] = process.argv.slice(2);
 const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
-await p.goto('http://localhost:3080' + route, { waitUntil: 'networkidle' });
+await p.goto('http://localhost:3260' + route, { waitUntil: 'networkidle' });
 await p.waitForTimeout(3000);
 await p.locator('nextjs-portal').getByText(/Issue/).first().click();
 await p.waitForTimeout(1500);

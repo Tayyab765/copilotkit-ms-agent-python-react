@@ -4,7 +4,7 @@ const require = createRequire(new URL('../autorecorder/package.json', import.met
 const { chromium } = require('playwright');
 const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1400, height: 900 } });
 const errs = []; p.on('console', m => { if (m.type() === 'error' && !/Date.now|ERR_/.test(m.text())) errs.push(m.text().slice(0, 300)); });
-await p.goto('http://localhost:3080/human-in-the-loop/interrupt-flow', { waitUntil: 'networkidle' });
+await p.goto('http://localhost:3260/human-in-the-loop/interrupt-flow', { waitUntil: 'networkidle' });
 const t = p.locator('textarea').first(); await t.waitFor(); await p.waitForTimeout(6000);
 await t.fill('Hi there'); await t.press('Enter');
 await p.locator('input[name=response]').waitFor({ timeout: 60000 });
