@@ -1,4 +1,5 @@
-// Doc: webmcp (ms-agent-python), "Keep one tool private", block titled DeleteOrder.tsx, verbatim below.
+// Doc: webmcp (ms-agent-python), "Expose every tool", the webmcp: false block (useFrontendTool call, verbatim below).
+// ADDED: the page shows only the useFrontendTool call; wrapped in a component with its imports.
 // ADDED: the page never defines deleteOrder; stand-in.
 async function deleteOrder(_orderId: string): Promise<void> {} // ADDED
 
@@ -10,11 +11,8 @@ export function DeleteOrder() {
     name: "deleteOrder",
     description: "Delete one of the signed-in user's orders",
     parameters: z.object({ orderId: z.string() }),
-    handler: async ({ orderId }) => {
-      await deleteOrder(orderId);
-      return "Deleted";
-    },
-    webmcp: false,
+    handler: async ({ orderId }) => deleteOrder(orderId),
+    webmcp: false, // [!code highlight]
   });
 
   return null;
