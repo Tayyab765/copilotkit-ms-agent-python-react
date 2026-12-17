@@ -10,6 +10,7 @@ import { waitForPageReady } from '../core/page-ready';
 import {
   runA2uiDynamicAction,
   runAgentTriggerAction,
+  runChatControlsAction,
   runDocumentStreamAction,
   runGenuiAction,
     runHeadlessThreadsAction,
@@ -49,6 +50,8 @@ export const ACTION_MAP: Record<string, PageActionHandler> = {
   'components-transports': runKeyboardSendAction,
   'open-generative-ui': runOpenGenUiAction,
   'programmatic-control': runAgentTriggerAction,
+  // Open, close, and feedback: open-state -> programmatic -> feedback routes, each feature clicked and checked.
+  'chat-controls': runChatControlsAction,
   'state-streaming': runDocumentStreamAction,
   'state-rendering': runDocumentStreamAction,
   'mcp-apps': runPromptOrError,

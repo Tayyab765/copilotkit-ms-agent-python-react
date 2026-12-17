@@ -34,3 +34,4 @@ Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime`
 - **#9** Catalogs: `Product` and `ProductRow` are never defined (team testing doc).
 - **#10** Shared State / State Streaming / Tool Call Rendering / Fixed Schema A2UI: `SYSTEM_PROMPT`, the `tools` module, the `display_flight` tool and the agent factory calls are never shown.
 - **#11** Next.js logs `require('node:crypto').randomUUID()` "unstable value in a Client Component" from `CopilotKitProvider` on every route.
+- **#12** Open, close, and feedback: `<CopilotSidebar defaultOpen={false} />` does not stay closed: the sidebar renders closed, then opens itself about 1 s after load (two probes, `@copilotkit/react-core` 1.93.0). The page's controlled `open` / `onOpenChange` keeps it closed, and the open/close buttons and thumbs feedback work.
