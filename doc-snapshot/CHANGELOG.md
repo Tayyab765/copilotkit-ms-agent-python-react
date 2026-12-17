@@ -56,4 +56,10 @@ What each `drift.mjs --sync` took into the snapshot (newest first).
 
 ## 2026-12-11 (webmcp)
 
+## 2026-12-17 (inspector, quickstart)
+
+- Reviewed 2026-12-17: quickstart install now pins `@ag-ui/client@1.0.5` (was 1.0.2); the harness already installs 1.0.5, so no change. Inspector is Backend (excluded).
+- quickstart: HIGH code, install (+1 / -1)
+- inspector: LOW prose (+11 / -6)
+
 - webmcp: HIGH code, structure (+113 / -127)

@@ -1,6 +1,6 @@
 {
  "root": "ms-agent-python",
- "savedAt": "2026-12-11",
+ "savedAt": "2026-12-17",
  "pages": {
   "/ms-agent-python/telemetry": [],
   "/ms-agent-python/frontend-tools": [
@@ -271,6 +271,7 @@
    "/ms-agent-python/frontend-tools",
    "/ms-agent-python/generative-ui/components",
    "/ms-agent-python/headless-threads",
+   "/ms-agent-python/intelligence/learned-skills",
    "/ms-agent-python/intelligence/overview",
    "/ms-agent-python/intelligence/quickstart",
    "/ms-agent-python/learning",

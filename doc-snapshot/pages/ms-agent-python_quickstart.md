@@ -305,7 +305,7 @@ using Microsoft.Extensions.AI;
                 ### Install CopilotKit packages [#install-copilotkit-packages]
 
                 ```npm
-                npm install @copilotkit/react-ui @copilotkit/react-core @copilotkit/runtime @ag-ui/client@1.0.2
+                npm install @copilotkit/react-ui @copilotkit/react-core @copilotkit/runtime @ag-ui/client@1.0.5
                 ```
             </Step>
             <Step>

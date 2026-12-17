@@ -2,7 +2,7 @@
 
 Open doc defects for https://docs.copilotkit.ai/ms-agent-python (React pages). Statuses and reasons come from the team testing doc (`team-testing-doc.docx`, section "Microsoft-agent-framework (Python)", React); the harness builds every page verbatim.
 
-Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime` 1.90.x (npm latest in CI), `@ag-ui/client` 1.0.5 (the doc pins 1.0.2), Next.js 16.4.5, React 19.3.0 · `agent-framework-ag-ui` 1.8.1, `agent-framework-core` 1.26.0, `agent-framework-openai` 1.18.2, FastAPI 0.162.7 · Node 26, npm 11, Python 3.13 (CI) · Microsoft Windows 11 · docs snapshot 2026-12-07. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
+Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime` 1.90.x (npm latest in CI), `@ag-ui/client` 1.0.5 as the doc pins it (since 2026-12-17), Next.js 16.4.5, React 19.3.0 · `agent-framework-ag-ui` 1.8.1, `agent-framework-core` 1.26.0, `agent-framework-openai` 1.18.2, FastAPI 0.162.7 · Node 26, npm 11, Python 3.13 (CI) · Microsoft Windows 11 · docs snapshot 2026-12-07. CI installs npm `latest` CopilotKit / AG-UI each run (`VERSIONS.md`).
 
 ## Dev blockers
 
