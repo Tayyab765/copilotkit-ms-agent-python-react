@@ -8,7 +8,7 @@ export const PAGES_C = [
     docPath: 'shared-state', route: 'shared-state-read-write',
     ideFile: 'backend/c_shared_state.py', startLine: 1, endLine: 60,
     extraTabs: [{ filePath: 'frontend/app/shared-state-read-write/page.tsx', startLine: 40, endLine: 70 }],
-    prompt: 'Remember that I love hiking. Also, what is my name?',
+    prompt: 'What is my name and which language do I prefer? Also add a note that I love hiking.',
     waitAfterPromptMs: 20000, // recorder: the text reply lands before set_notes fills the scratch pad, so a shorter wait ends the take mid-run
   },
   {
@@ -19,7 +19,8 @@ export const PAGES_C = [
       { filePath: 'frontend/app/shared-state/rendering-in-app/page.tsx', startLine: 1, endLine: 17 },
       { filePath: 'frontend/app/shared-state/rendering-in-app/harness/page.tsx', startLine: 1, endLine: 16 },
     ],
-    prompt: 'Hi! What can you see?',
+    prompt: 'What is in my Project launch?',
+    prompts: ['What is in my Project launch?', 'Mark "Build a prototype" as done.'], // both asked, in order (runRenderingInAppAction)
   },
   {
     id: 'state-streaming', name: 'Shared State - State Streaming', videoName: 'StateStreaming',
@@ -34,7 +35,7 @@ export const PAGES_C = [
     docPath: 'shared-state/agent-readonly', route: 'readonly-state-agent-context',
     ideFile: 'backend/c_readonly.py', startLine: 1, endLine: 86,
     extraTabs: [{ filePath: 'frontend/app/readonly-state-agent-context/page.tsx', startLine: 1, endLine: 74 }],
-    prompt: 'What do you know about me from my context?',
+    prompt: 'What is my name, my timezone and my recent activity?',
   },
   {
     id: 'human-in-the-loop', name: 'Human in the Loop - useHumanInTheLoop', videoName: 'HumanInTheLoop',
