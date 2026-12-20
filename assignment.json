@@ -297,12 +297,13 @@
    "child": false,
    "docPath": "generative-ui/components",
    "reachable": "sidebar",
-   "status": "⚠️",
+   "status": "✅",
    "findings": [
     4
    ],
    "links": [],
    "notes": [
+    "Team doc (2026-12-20): ✅ Working (was ⚠️).",
     "Note: needs maplibre-gl, a threadId in chat({...}), and route.ts uses the built-in agent (team doc)."
    ]
   },
@@ -355,11 +356,12 @@
    "child": false,
    "docPath": "generative-ui/components/state-and-actions",
    "reachable": "sidebar",
-   "status": "⚠️",
+   "status": "✅",
    "findings": [
     5
    ],
    "notes": [
+    "Team doc (2026-12-20): ✅ Working (was ⚠️).",
     "Note: cart / cart item never given; no useGenerativeUIFunction handler mounted (team doc)."
    ],
    "links": []
@@ -643,13 +645,13 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "❌",
+   "status": "✅",
    "findings": [
     3
    ],
    "links": [],
    "notes": [
-    "Issue: marked failing in the team testing doc (\"Not Working\")."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ]
   },
   {

@@ -536,12 +536,13 @@
    "id": "components",
    "label": "Components and surfaces",
    "group": "Declarative",
-   "status": "⚠️",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-python/generative-ui/components",
    "route": "/generative-ui/components",
    "prompt": "Show a card with a bar chart of plan prices: Starter 10, Team 30, Enterprise 99, and a Buy button.",
    "notes": [
+    "Team doc (2026-12-20): ✅ Working (was ⚠️).",
     "Note: needs maplibre-gl, a threadId in chat({...}), and route.ts uses the built-in agent (team doc)."
    ],
    "findings": [
@@ -623,12 +624,13 @@
    "id": "components-state-actions",
    "label": "State and actions",
    "group": "Declarative",
-   "status": "⚠️",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-python/generative-ui/components/state-and-actions",
    "route": "/generative-ui/components-sub/state-and-actions",
    "prompt": "Show me product cards for productId shoe-1 named Runner and productId shoe-2 named Trail.",
    "notes": [
+    "Team doc (2026-12-20): ✅ Working (was ⚠️).",
     "Note: cart / cart item never given; no useGenerativeUIFunction handler mounted (team doc)."
    ],
    "findings": [
@@ -1102,13 +1104,13 @@
    "id": "subagents",
    "label": "Sub-agents",
    "group": "Agent Capabilities",
-   "status": "❌",
+   "status": "✅",
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-python/multi-agent/subagents",
    "route": "/subagents",
    "prompt": "Write a short blog post about why cats are great.",
    "notes": [
-    "Issue: marked failing in the team testing doc (\"Not Working\")."
+    "Team doc (2026-12-20): ✅ Working (was ❌)."
    ],
    "findings": [
     3
