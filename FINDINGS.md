@@ -12,7 +12,20 @@ Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime`
 
 ### [Dynamic Schema A2UI](https://docs.copilotkit.ai/ms-agent-python/generative-ui/a2ui/dynamic-schema)
 
-**#2** Marked failing in the team testing doc; no further detail recorded.
+**#2** The dashboard never renders: every surface crashes in the renderer, and the documented agent setup never injects `generate_a2ui`.
+
+*Zod version (the crash)*
+- **Doc:** `definitions.ts` has `import { z } from "zod";`. The page gives no frontend install command and no Zod version; a plain install gives Zod 4 (4.6.7).
+- **Error (every run that drew a surface with the published agent setup, "Show me my sales dashboard for this quarter"):** `A2UI render error: Cannot read properties of undefined (reading 'map')`, thrown in `PayloadValidator.validateComponent` (`@a2ui/web_core` 0.15.0). It reads `result.error.errors`, which Zod 4 removed; `@copilotkit/a2ui-renderer` 1.93.1 depends on `zod` `^3.25.75`.
+- **Confirmed by harness:** with `import { z } from "zod/v3";` (test only, reverted) the crash is gone, but only empty titled cards render, after two "Couldn't generate the UI" errors.
+
+*Agent setup (`agent-framework-ag-ui` 1.9.0)*
+- **Doc:** "The `agent-framework-ag-ui` adapter injects and runs `generate_a2ui` itself when the runtime forwards `injectA2UITool: true`", with `agent = AgentFrameworkAgent(agent=base_agent)` and an `a2ui_config` of `recovery` and `default_catalog_id`.
+- **Result:** `generate_a2ui` is never injected. The model calls the middleware's `render_a2ui` instead and guesses the props (`Card` with `children` and no `title`; the page's `Card` needs `title` and takes `child`). Three things are missing from the page:
+  - The adapter injects only when `a2ui_config` also has `"inject_a2ui_tool": True` ("required backend opt-in" in its docstring).
+  - `add_agent_framework_fastapi_endpoint` ignores `a2ui_config` when the agent is already an `AgentFrameworkAgent`, as the page's is.
+  - `chat_client` is never built. With the quickstart's `OpenAIChatClient` the injected sub-agent fails: `A2UI render_a2ui arguments did not parse as a JSON object`. Only a docstring in the Code tab says it must be an `OpenAIChatCompletionClient`, and that client returns a 400 with `gpt-6-luna` unless `reasoning_effort` is `none`.
+- **Confirmed by harness:** with all of these changed plus `zod/v3` (test only, reverted) the dashboard renders with the page's `Metric`, `StatusBadge`, `InfoRow` and `DataTable`.
 
 ### [Sub-agents](https://docs.copilotkit.ai/ms-agent-python/multi-agent/subagents)
 
@@ -35,3 +48,4 @@ Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime`
 - **#10** Shared State / State Streaming / Tool Call Rendering / Fixed Schema A2UI: `SYSTEM_PROMPT`, the `tools` module, the `display_flight` tool and the agent factory calls are never shown.
 - **#11** Next.js logs `require('node:crypto').randomUUID()` "unstable value in a Client Component" from `CopilotKitProvider` on every route.
 - **#12** Open, close, and feedback: `<CopilotSidebar defaultOpen={false} />` does not stay closed: the sidebar renders closed, then opens itself about 1 s after load (two probes, `@copilotkit/react-core` 1.93.0). The page's controlled `open` / `onOpenChange` keeps it closed, and the open/close buttons and thumbs feedback work.
+- **#13** Dynamic Schema A2UI: `./chat`, `_components/badge`, `_components/button` and the `/api/copilotkit-declarative-gen-ui` route are never shown; the endpoint snippet serves an undefined `a2ui_recovery_agent`; the `page.tsx` snippet is cut off before its closing `);` and `}`; the Code tab's agent imports `_shared.a2ui_sales` (never shown), and its `page.tsx` comment says `injectA2UITool: false` while its agent relies on `true`; the "A2UI agent tool" block is LangGraph (`ag_ui_langgraph`).

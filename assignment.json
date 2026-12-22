@@ -446,7 +446,7 @@
     2
    ],
    "notes": [
-    "Issue: marked failing in the team testing doc; no detail recorded."
+    "Issue: every surface crashes in the renderer (the page's plain `zod` import gives Zod 4), and the documented agent setup never injects `generate_a2ui`."
    ],
    "links": []
   },

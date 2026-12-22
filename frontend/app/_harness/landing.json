@@ -754,9 +754,9 @@
    "reachable": "sidebar",
    "docUrl": "https://docs.copilotkit.ai/ms-agent-python/generative-ui/a2ui/dynamic-schema",
    "route": "/declarative-gen-ui",
-   "prompt": "Show my team performance.",
+   "prompt": "Show me my sales dashboard for this quarter",
    "notes": [
-    "Issue: marked failing in the team testing doc; no detail recorded."
+    "Issue: every surface crashes in the renderer (the page's plain `zod` import gives Zod 4), and the documented agent setup never injects `generate_a2ui`."
    ],
    "findings": [
     2

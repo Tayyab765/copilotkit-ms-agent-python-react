@@ -74,7 +74,7 @@ export const PAGES_B = [
     docPath: 'generative-ui/a2ui/dynamic-schema', route: 'declarative-gen-ui',
     ideFile: 'frontend/app/declarative-gen-ui/page.tsx', startLine: 1, endLine: 40,
     extraTabs: [{ filePath: 'backend/b_a2ui_dynamic.py', startLine: 1, endLine: 19 }],
-    prompt: "Show my team performance.",
+    prompt: "Show me my sales dashboard for this quarter", // the page's own prompt
     timeouts: { replyStartMs: 180000, replyStreamMs: 180000 },
   },
   {

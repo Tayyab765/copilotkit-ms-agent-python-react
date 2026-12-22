@@ -27,7 +27,13 @@ mount(app, "/mcp-apps", _standin("mcp_apps_agent", "MCP_APPS_PROMPT"), "group_b"
 mount(app, "/declarative_json_render", _standin("byoc_json_render", "BYOC_JSON_RENDER_PROMPT"), "group_b")
 mount(app, "/declarative_hashbrown", _standin("hashbrown_dashboard", "BYOC_HASHBROWN_PROMPT"), "group_b")
 # A2UI: Dynamic Schema's own agent (a2ui_dynamic.py) for the A2UI pages; Fixed Schema's agent.
-mount(app, "/declarative_gen_ui", attr("b_a2ui_dynamic", "agent"), "group_b")
-mount(app, "/a2ui-dynamic", attr("b_a2ui_dynamic", "agent"), "group_b")
+# Doc: generative-ui/a2ui/dynamic-schema, "Set recovery and catalog policy on the endpoint" (src/agents/agent_server.py):
+# the published `a2ui_config`, verbatim. CHANGED: its `agent=a2ui_recovery_agent, path="/a2ui_recovery"` (an agent the
+# page never defines) is the page's own agent at the path the frontend route calls.
+A2UI_CONFIG = {
+    "recovery": {"maxAttempts": 3},
+    "default_catalog_id": "declarative-gen-ui-catalog",
+}
+mount(app, "/declarative_gen_ui", attr("b_a2ui_dynamic", "agent"), "group_b", a2ui_config=A2UI_CONFIG)
 mount(app, "/a2ui_fixed_schema", lambda: __import__("b_a2ui_fixed").create_a2ui_fixed_agent(chat_client), "group_b")
 mount(app, "/a2ui-fixed", lambda: __import__("b_a2ui_fixed").create_a2ui_fixed_agent(chat_client), "group_b")
