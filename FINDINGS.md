@@ -6,10 +6,6 @@ Stack: `@copilotkit/react-core` / `@copilotkit/react-ui` / `@copilotkit/runtime`
 
 ## Dev blockers
 
-### [Reasoning](https://docs.copilotkit.ai/ms-agent-python/generative-ui/reasoning)
-
-**#1** Marked failing in the team testing doc ("Issue"); no further detail recorded.
-
 ### [Dynamic Schema A2UI](https://docs.copilotkit.ai/ms-agent-python/generative-ui/a2ui/dynamic-schema)
 
 **#2** The dashboard never renders: every surface crashes in the renderer, and the documented agent setup never injects `generate_a2ui`.
